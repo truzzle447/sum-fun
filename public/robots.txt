@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://sumfunacademy.co.za/sitemap.xml
+Host: https://sumfunacademy.co.za
